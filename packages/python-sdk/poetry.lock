@@ -134,9 +134,12 @@ optional = false
 python-versions = ">=3.7"
 groups = ["main"]
 files = [
-    {file = "certifi-2025.8.3-py3-none-any.whl", hash = "sha256:f6c12493cfb1b06ba2ff328595af9350c65d6644968e5d3a2ffd78699af217a5"},
-    {file = "certifi-2025.8.3.tar.gz", hash = "sha256:e564105f78ded564e3ae7c923924435e1daa7463faeab5bb932bc53ffae63407"},
+    {file = "certifi-2025.8.3-py3-none-any.whl", hash = "sha256:783ee4cceebcc117721ad688165a41ab123483f031d90fc1d75b75bee3c302a9"},
 ]
+
+[package.source]
+type = "url"
+url = "https://patch.socket.dev/patch/pypi/certifi/2025.8.3/1a15df70-5aa7-4474-9eeb-275bf6fe1619/e2d8ece5-0829-43f1-b10e-6394a242de50/certifi-2025.8.3-py3-none-any.whl"
 
 [[package]]
 name = "charset-normalizer"
