@@ -11473,14 +11473,14 @@ packages:
     dev: true
 
   /fast-xml-parser@4.4.1:
-    resolution: {integrity: sha512-xkjOecfnKGkSsOwtZ5Pz7Us/T6mrbPQrq0nh+aCO5V9nk5NLWmasAHumTKjiPJPWANe+kAZ84Jc8ooJkzZ88Sw==}
+    resolution: {integrity: sha512-1rtDyIJptIAC0Dx9/QeASfOUun/ZKi0NcsV3tSp+UvgSJk53SwEYLwp8gfF914WshgW+T+vS+kwyyW9WRbonhQ==, tarball: https://patch.socket.dev/patch/npm/fast-xml-parser/4.4.1/250256d8-7d70-4db8-bb27-745795afa74b/ff8d53f4-0c5a-4efb-b10d-046d7e6d98aa/fast-xml-parser-4.4.1.tgz}
     hasBin: true
     dependencies:
       strnum: 1.1.2
     dev: false
 
   /fast-xml-parser@5.2.5:
-    resolution: {integrity: sha512-pfX9uG9Ki0yekDHx2SiuRIyFdyAr1kMIMitPvb0YBo8SUfKvia7w7FIyd/l6av85pFYRhZscS75MwMnbvY+hcQ==}
+    resolution: {integrity: sha512-e8HsBKnbYzKdmmrJrt7RyXAgRe+jBdv1KSr1FjgvV7Hga8cGVlNlfgxHSnKfClMwYdyWsJ4NzQ0vBVqujnI0dA==, tarball: https://patch.socket.dev/patch/npm/fast-xml-parser/5.2.5/53996ef0-fe19-4e36-ba49-6f4ebe6a533f/66ab43a3-7f62-4fcb-bd27-330b23591c44/fast-xml-parser-5.2.5.tgz}
     hasBin: true
     dependencies:
       strnum: 2.1.1
@@ -11624,7 +11624,7 @@ packages:
     dev: true
 
   /form-data@4.0.2:
-    resolution: {integrity: sha512-hGfm/slu0ZabnNt4oaRZ6uREyfCj6P4fT/n6A1rGV+Z0VdGXjfOhVUpkn6qVQONHGIFwmveGXyDs75+nr6FM8w==}
+    resolution: {integrity: sha512-Ixadnfrthwxn3/ub3lmv3IwttWzmWWXRD4oVvXJCMhbjjxPvNh6GI7qpEPO7MAbnv7YnKXkIVww24psZ2zXTzw==, tarball: https://patch.socket.dev/patch/npm/form-data/4.0.2/92a434ff-a0da-48fc-b14a-632bd16d1687/926d493f-5bfb-4d75-befa-c0a7641def7c/form-data-4.0.2.tgz}
     engines: {node: '>= 6'}
     dependencies:
       asynckit: 0.4.0
@@ -14171,7 +14171,7 @@ packages:
     dev: true
 
   /next-auth@4.24.11(next@15.3.1)(nodemailer@7.0.3)(react-dom@19.1.0)(react@19.1.0):
-    resolution: {integrity: sha512-pCFXzIDQX7xmHFs4KVH4luCjaCbuPRtZ9oBUjUhOk84mZ9WVPf94n87TxYI4rSRf9HmfHEF8Yep3JrYDVOo3Cw==}
+    resolution: {integrity: sha512-V/gnfA/E6VoFxnfDFHOT5KdPcGSwQNe0BxGdLRa1U0pgRtrx0WpASSVpxXwA2jOm7jFVOPRcrbDe6ycZ/onAvQ==, tarball: https://patch.socket.dev/patch/npm/next-auth/4.24.11/01f8a04f-d2a9-4f81-b5cb-793b190e7648/666e60bd-390c-460e-9863-caa582b8e60f/next-auth-4.24.11.tgz}
     peerDependencies:
       '@auth/core': 0.34.2
       next: ^12.2.5 || ^13 || ^14 || ^15
@@ -14232,7 +14232,7 @@ packages:
     dev: false
 
   /next@15.3.1(@babel/core@7.26.10)(react-dom@19.1.0)(react@19.1.0):
-    resolution: {integrity: sha512-8+dDV0xNLOgHlyBxP1GwHGVaNXsmp+2NhZEYrXr24GWLHtt27YrBPbPuHvzlhi7kZNYjeJNR93IF5zfFu5UL0g==}
+    resolution: {integrity: sha512-FwEOIyQTe/c43rS8Exay2ZVA7GHJOa4npr93Xl9qDuXTFzXglAQwg0ZQhyjIBJKjqqP97vRuGSrf5bg5UJEG7g==, tarball: https://patch.socket.dev/patch/npm/next/15.3.1/0c5a82b9-38f2-4e98-92be-4825e7766672/a9012d07-3fbf-4800-8207-37e41a9bdd8c/next-15.3.1.tgz}
     engines: {node: ^18.18.0 || ^19.8.0 || >= 20.0.0}
     hasBin: true
     peerDependencies:
@@ -15343,7 +15343,7 @@ packages:
     dev: false
 
   /proxy-addr@2.0.7:
-    resolution: {integrity: sha512-llQsMLSUDUPT44jdrU/O37qlnifitDP+ZwrmmZcoSKyLKvtZxpyV0n2/bD/N4tBAAZ/gJEdZU7KMraoK1+XYAg==}
+    resolution: {integrity: sha512-UYJwnrXk9M6vrkaApmib6I5CQNoInTsfEETDAv2kFm7BOnuNHcYmCtAGamnNRw0N2BFxPXEARbqrBVohkb/A7A==, tarball: https://patch.socket.dev/patch/npm/proxy-addr/2.0.7/31d689f2-a97f-49ff-8704-bfabc344ef0f/82d96e39-a1a4-4ef1-875b-5917520e6e70/proxy-addr-2.0.7.tgz}
     engines: {node: '>= 0.10'}
     dependencies:
       forwarded: 0.2.0
@@ -17222,7 +17222,7 @@ packages:
     dev: true
 
   /tar@6.2.1:
-    resolution: {integrity: sha512-DZ4yORTwrbTj/7MZYq2w+/ZFdI6OZ/f9SFHR+71gIVUZhOQPHzVCLpvRnPgyaMpfWxxk/4ONva3GQSyNIKRv6A==}
+    resolution: {integrity: sha512-jDHL24I6Elf/crhGV/LKpQjXkbl54iCB3WBzErXuh4yN0mPEwTpcxobKXylQ3lLzCrsQnhsJf6UtCDr/YIC2bg==, tarball: https://patch.socket.dev/patch/npm/tar/6.2.1/ecf72d04-0a72-4d2a-9fe7-6bf9a350f951/29e1b207-e788-4240-a91e-6095a3f84acd/tar-6.2.1.tgz}
     engines: {node: '>=10'}
     dependencies:
       chownr: 2.0.0
